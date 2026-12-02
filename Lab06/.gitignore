@@ -1,0 +1,16 @@
+# virtual environments
+venv/
+.venv/
+env/
+ENV/
+# caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
